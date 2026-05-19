@@ -3,9 +3,9 @@ import time
 import sys
 
 # ── CONFIG ─────────────────────────────────────────────────────────────────
-KUMA_URL  = "http://10.11.253.20:3001"
-KUMA_USER = "itadmin"
-KUMA_PASS = "CfC!C!609%"
+KUMA_URL  = "ip_or_domain_of_kuma"  # e.g. "http://localhost:3001"
+KUMA_USER = "username"
+KUMA_PASS = "password"
 
 INTERVAL     = 60   # seconds between pings
 MAX_RETRIES  = 3    # retries before marking downad
@@ -15,23 +15,8 @@ TARGET_BRANCH_COUNT = 22
 
 BRANCHES = [
     # ── TATA SDWAN links ─────────────────────────────────────────────────
-    ("Aluva", "5002", "10.11.2.30"),
-    ("Angamali", "5003", "10.11.3.30"),
-    ("Chalakudi", "5006", "10.11.6.30"),
-    ("Kesavadaspuram", "5029", "10.11.29.30"),
-    ("Kottakkal", "5035", "10.11.35.30"),
-    ("Kottiyam", "5036", "10.11.36.30"),
-    ("Kuttiyadi", "5041", "10.11.41.30"),
-    ("Manjeri", "5045", "10.11.45.30"),
-    ("Moovatupuzha", "5051", "10.11.51.30"),
-    ("Mulamthuruthy", "5053", "10.11.53.30"),
-    ("Nemom", "5054", "10.11.54.30"),
-    ("padijarethara", "5057", "10.11.57.30"),
-    ("Peyyad", "5066", "10.11.66.30"),
-    ("Vadanapilly", "5076", "10.11.76.30"),
-    ("Kuravilangad", "7034", "10.11.120.30"),
-    ("Karamana", "7064", "10.11.150.30"),
-    ("kollam", "7074", "10.11.160.30"),
+    ("name", "namecode", "ip for pinging"),
+
 ]
 
 # ── SOCKET SETUP ────────────────────────────────────────────────────────────
